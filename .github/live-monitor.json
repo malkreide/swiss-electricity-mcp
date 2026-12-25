@@ -1,0 +1,8 @@
+{
+  "workflow": "live-tests.yml",
+  "sources": [
+    "energiedashboard.admin.ch (main + PyPI)"
+  ],
+  "max_age_hours": 192,
+  "expected_cron": "23 5 * * 1"
+}

@@ -7,7 +7,7 @@
 # zieht die andere im selben Commit mit.
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.16.9
+    rev: v0.17.3
     hooks:
       # `files` spiegelt `ruff check src/ tests/ scripts/` aus der CI. Ohne
       # die Einschraenkung pruefte pre-commit auch Python ausserhalb dieser

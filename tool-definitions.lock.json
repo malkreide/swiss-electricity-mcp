@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tool_count": 12,
-  "sha256": "5bfc99366df53854d7fff81eef79760bb2dda76d7ed16a995acfc280427cc2ea",
+  "sha256": "6900c9233d9fac9de8ecafeed19cb63dec700bf3c10480161f3d91941226fea5",
   "tools": [
     {
       "name": "consumption_search_bfe_datasets",
@@ -16,25 +16,21 @@
             "description": "Free-text search",
             "maxLength": 200,
             "minLength": 1,
-            "title": "Query",
             "type": "string"
           },
           "bfe_only": {
             "default": true,
-            "title": "Bfe Only",
             "type": "boolean"
           },
           "limit": {
             "default": 20,
             "maximum": 50,
             "minimum": 1,
-            "title": "Limit",
             "type": "integer"
           },
           "offset": {
             "default": 0,
             "minimum": 0,
-            "title": "Offset",
             "type": "integer"
           },
           "response_format": {
@@ -43,14 +39,12 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
         "required": [
           "query"
         ],
-        "title": "consumption_search_bfe_datasetsArguments",
         "type": "object"
       }
     },
@@ -66,20 +60,17 @@
           "query": {
             "maxLength": 200,
             "minLength": 1,
-            "title": "Query",
             "type": "string"
           },
           "limit": {
             "default": 10,
             "maximum": 50,
             "minimum": 1,
-            "title": "Limit",
             "type": "integer"
           },
           "offset": {
             "default": 0,
             "minimum": 0,
-            "title": "Offset",
             "type": "integer"
           },
           "response_format": {
@@ -88,14 +79,12 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
         "required": [
           "query"
         ],
-        "title": "consumption_search_zurichArguments",
         "type": "object"
       }
     },
@@ -112,7 +101,6 @@
             "default": 60,
             "maximum": 200,
             "minimum": 1,
-            "title": "Limit Months",
             "type": "integer"
           },
           "response_format": {
@@ -121,11 +109,9 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
-        "title": "dashboard_get_consumer_price_indexArguments",
         "type": "object"
       }
     },
@@ -142,7 +128,6 @@
             "default": 90,
             "maximum": 400,
             "minimum": 1,
-            "title": "Limit Days",
             "type": "integer"
           },
           "response_format": {
@@ -151,11 +136,9 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
-        "title": "dashboard_get_consumption_forecastArguments",
         "type": "object"
       }
     },
@@ -175,11 +158,9 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
-        "title": "dashboard_get_production_mixArguments",
         "type": "object"
       }
     },
@@ -202,14 +183,12 @@
               "Graubuenden",
               "ZentralOst"
             ],
-            "title": "Region",
             "type": "string"
           },
           "limit_weeks": {
             "default": 52,
             "maximum": 300,
             "minimum": 1,
-            "title": "Limit Weeks",
             "type": "integer"
           },
           "response_format": {
@@ -218,11 +197,9 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
-        "title": "dashboard_get_storage_lakesArguments",
         "type": "object"
       }
     },
@@ -235,7 +212,6 @@
       },
       "input_schema": {
         "properties": {},
-        "title": "electricity_check_statusArguments",
         "type": "object"
       }
     },
@@ -254,20 +230,17 @@
             },
             "maxItems": 20,
             "minItems": 1,
-            "title": "Bfs Numbers",
             "type": "array"
           },
           "category": {
             "description": "Verbrauchskategorie (e.g. C3)",
             "maxLength": 4,
             "minLength": 1,
-            "title": "Category",
             "type": "string"
           },
           "period": {
             "maximum": 2100,
             "minimum": 2009,
-            "title": "Period",
             "type": "integer"
           },
           "response_format": {
@@ -276,7 +249,6 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
@@ -285,7 +257,6 @@
           "category",
           "period"
         ],
-        "title": "tariff_compare_municipalitiesArguments",
         "type": "object"
       }
     },
@@ -301,7 +272,6 @@
           "bfs_nr": {
             "description": "BFS-Gemeindenummer (e.g. 261=Zuerich)",
             "minimum": 1,
-            "title": "Bfs Nr",
             "type": "integer"
           },
           "category": {
@@ -315,8 +285,7 @@
               }
             ],
             "default": null,
-            "description": "Verbrauchskategorie",
-            "title": "Category"
+            "description": "Verbrauchskategorie"
           },
           "period_from": {
             "anyOf": [
@@ -328,8 +297,7 @@
                 "type": "null"
               }
             ],
-            "default": null,
-            "title": "Period From"
+            "default": null
           },
           "period_to": {
             "anyOf": [
@@ -341,14 +309,12 @@
                 "type": "null"
               }
             ],
-            "default": null,
-            "title": "Period To"
+            "default": null
           },
           "limit": {
             "default": 100,
             "maximum": 500,
             "minimum": 1,
-            "title": "Limit",
             "type": "integer"
           },
           "response_format": {
@@ -357,14 +323,12 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
         "required": [
           "bfs_nr"
         ],
-        "title": "tariff_get_by_municipalityArguments",
         "type": "object"
       }
     },
@@ -381,7 +345,6 @@
             "description": "Canton name in German",
             "maxLength": 40,
             "minLength": 1,
-            "title": "Canton",
             "type": "string"
           },
           "category": {
@@ -394,8 +357,7 @@
                 "type": "null"
               }
             ],
-            "default": null,
-            "title": "Category"
+            "default": null
           },
           "period_from": {
             "anyOf": [
@@ -407,8 +369,7 @@
                 "type": "null"
               }
             ],
-            "default": null,
-            "title": "Period From"
+            "default": null
           },
           "period_to": {
             "anyOf": [
@@ -420,14 +381,12 @@
                 "type": "null"
               }
             ],
-            "default": null,
-            "title": "Period To"
+            "default": null
           },
           "limit": {
             "default": 200,
             "maximum": 500,
             "minimum": 1,
-            "title": "Limit",
             "type": "integer"
           },
           "response_format": {
@@ -436,14 +395,12 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
         "required": [
           "canton"
         ],
-        "title": "tariff_get_median_cantonArguments",
         "type": "object"
       }
     },
@@ -466,8 +423,7 @@
                 "type": "null"
               }
             ],
-            "default": null,
-            "title": "Category"
+            "default": null
           },
           "period_from": {
             "anyOf": [
@@ -479,8 +435,7 @@
                 "type": "null"
               }
             ],
-            "default": null,
-            "title": "Period From"
+            "default": null
           },
           "period_to": {
             "anyOf": [
@@ -492,14 +447,12 @@
                 "type": "null"
               }
             ],
-            "default": null,
-            "title": "Period To"
+            "default": null
           },
           "limit": {
             "default": 200,
             "maximum": 500,
             "minimum": 1,
-            "title": "Limit",
             "type": "integer"
           },
           "response_format": {
@@ -508,11 +461,9 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
-        "title": "tariff_get_median_swissArguments",
         "type": "object"
       }
     },
@@ -531,11 +482,9 @@
               "json",
               "markdown"
             ],
-            "title": "Response Format",
             "type": "string"
           }
         },
-        "title": "tariff_list_categoriesArguments",
         "type": "object"
       }
     }
